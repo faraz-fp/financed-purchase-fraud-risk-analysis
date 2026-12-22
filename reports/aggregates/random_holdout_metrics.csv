@@ -1,0 +1,2 @@
+model_name,n_cases,n_positives,positive_rate,average_precision,roc_auc
+hist_gradient_boosting,18558,264,0.014225670869705788,0.11375773087990573,0.8257202021858467

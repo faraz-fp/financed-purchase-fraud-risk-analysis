@@ -1,0 +1,9 @@
+# Versions present in the local Python 3.13.9 environment.
+numpy==2.1.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
+jupyter==1.1.1
+notebook==7.3.2
+ipykernel==6.29.5

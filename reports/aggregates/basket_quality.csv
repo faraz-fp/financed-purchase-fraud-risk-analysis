@@ -1,0 +1,8 @@
+diagnostic,count
+Applications with an identical full-feature basket elsewhere,73803
+Distinct basket hashes,25119
+Zero recorded prices,8095
+Missing manufacturer fields in occupied positions,1273
+Missing model fields in occupied positions,1273
+Applications where supplied item count differs from recorded quantity sum,3457
+Applications where supplied item count differs from occupied positions,38

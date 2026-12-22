@@ -1,0 +1,15 @@
+feature,n_unique_observed,n_missing,constant_in_training,removed_in_redundancy_ablation
+reported_item_count,36,0,False,False
+occupied_slots,24,0,False,False
+recorded_price_count,24,0,False,True
+missing_price_in_occupied_slots,1,0,True,True
+sum_recorded_slot_prices,3041,0,False,False
+mean_recorded_slot_prices,5021,0,False,False
+max_recorded_slot_price,1103,0,False,False
+zero_recorded_price_count,4,0,False,False
+recorded_quantity_count,24,0,False,True
+missing_quantity_in_occupied_slots,1,0,True,True
+sum_recorded_quantities,52,0,False,False
+max_recorded_quantity,18,0,False,False
+missing_make_in_occupied_slots,11,0,False,False
+missing_model_in_occupied_slots,11,0,False,True

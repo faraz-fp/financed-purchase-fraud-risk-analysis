@@ -1,0 +1,3 @@
+specification,numeric_inputs,categorical_inputs,validation_average_precision,validation_roc_auc
+15 engineered fields (baseline),14,1,0.10221676937824926,0.8327502642031996
+10 fields after constant/exact-duplicate removal,9,1,0.10221676937824926,0.8327502642031996

@@ -1,0 +1,16 @@
+feature,ap_decrease_mean,ap_decrease_std
+first_item_category,0.06468721370529948,0.005583517331714804
+sum_recorded_slot_prices,0.06040364166808691,0.00775903382958477
+max_recorded_slot_price,0.056825317366924054,0.0017940068612184122
+mean_recorded_slot_prices,0.03944551087406069,0.008447958176590943
+sum_recorded_quantities,0.007746714489942122,0.004350372148453874
+reported_item_count,0.007061124304922553,0.004091271899548097
+zero_recorded_price_count,0.0013832011431764769,0.0007006013186092033
+max_recorded_quantity,0.001131282091512098,0.0009253161730119925
+occupied_slots,0.0,0.0
+recorded_price_count,0.0,0.0
+missing_price_in_occupied_slots,0.0,0.0
+recorded_quantity_count,0.0,0.0
+missing_quantity_in_occupied_slots,0.0,0.0
+missing_make_in_occupied_slots,0.0,0.0
+missing_model_in_occupied_slots,0.0,0.0

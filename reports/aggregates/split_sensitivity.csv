@@ -1,0 +1,3 @@
+split,selected_model,validation_ap,holdout_cases,holdout_fraud_labels,holdout_prevalence,holdout_ap,holdout_roc_auc,holdout_baskets_seen_in_development
+Random stratified,hist_gradient_boosting,0.10221676937824926,18558,264,0.014225670869705788,0.11375773087990573,0.8257202021858467,0.7868843625390667
+Grouped basket sensitivity,hist_gradient_boosting,0.07067607532835782,18557,263,0.014172549442258986,0.06858505947659603,0.8133477659570488,0.0
